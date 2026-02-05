@@ -1,0 +1,15 @@
+agentic-honeypot/
+│
+├── app/
+│   ├── main.py
+│   ├── config.py
+│   ├── models.py
+│   ├── memory.py
+│   ├── detector.py
+│   ├── agent.py
+│   ├── extractor.py
+│   └── callback.py
+│
+├── .env
+├── requirements.txt
+└── README.md
