@@ -9,7 +9,10 @@ from app.callback import send_callback
 
 app = FastAPI(title="Agentic Honeypot API")
 
-
+@app.get("/")
+def root():
+    return {"message": "API is live. Use /docs for testing."}
+    
 @app.post("/api/honeypot")
 def honeypot_endpoint(
     payload: HoneypotRequest,
